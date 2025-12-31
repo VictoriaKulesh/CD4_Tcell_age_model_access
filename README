@@ -1,0 +1,49 @@
+# CD4 T cell age model — access request
+
+This repository is a public landing page for the **CD4_Tcell_age_model** project associated with the manuscript "Multiscale physiologically-based model of age-dependent CD4+ T-lymphocyte homeostasis".  
+The full implementation (model code, parameter values as implemented, and scripts to reproduce results) is maintained in a **private GitHub repository** to manage distribution and track usage.
+
+## How to request access
+To request access, please open a new issue in this repository using the **“Access request”** template or email us (see below).
+
+### Request access via GitHub Issue
+1. Go to the **Issues** tab
+2. Click **New issue**
+3. Choose **Access request**
+4. Fill in the requested information
+
+This helps us handle requests consistently and keep an auditable record.
+
+### Request access by email
+If you cannot use GitHub issues, email us with the information below.
+
+## Information we need from you
+Please include:
+- Your **full name**
+- **Affiliation** (institution / company)
+- **Role** (e.g., student, researcher, PI)
+- **GitHub username**
+- Intended **use case** (brief)
+- Whether the request is for **academic/non-profit** use or **commercial/industry** use
+- A sentence confirming you will **cite the associated paper** if you use the model in your work
+
+## What you will receive
+If approved, you will be granted access to the private repository, which includes:
+- Model implementation code
+- Scripts to reproduce key results/figures
+- Basic usage instructions
+
+## License / Terms
+Access is granted **case-by-case**. Unless explicitly stated otherwise in the private repository, **no rights are granted beyond what is necessary to run the model for research purposes**.  
+If you require a commercial license or want to integrate the model into a product/platform, please contact us to discuss terms.
+
+## Citation
+If you use this model, please cite our paper:
+
+> *[Authors]*. *[Title]*. *[Journal]*, *[Year]*. DOI: *[DOI]*
+
+(We will update this section with the final citation once the manuscript is published.)
+
+## Contact
+- Email: viktoriaan37@gmail.com
+- Corresponding author / maintainer: Victoria Kulesh
